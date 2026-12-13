@@ -57,6 +57,14 @@
         "mode": "view",
         "file": "guide/app-due.html"
       }
+    },
+    {
+      "id": "cibanza",
+      "name": "Cibanza",
+      "tagline": "Monitora la tua alimentazione",
+      "description": "Cibanza è un diario alimentare personale da installare sul telefono. Registri quello che mangi scrivendolo o dettandolo, e l'app calcola calorie, macronutrienti, vitamine e minerali, confrontandoli con i riferimenti LARN. Mostra i riepiloghi di giorno, settimana e mese, ha oltre mille alimenti e la possibilità di aggiungerne personalizzati.",
+      "url": "https://oxigen8x.github.io/Cibanza/",
+      "logo": "img/cibanza/logo.webp"
     }
   ]
 }
